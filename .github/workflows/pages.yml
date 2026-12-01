@@ -1,0 +1,57 @@
+name: Publish SeoulmemoryofEvie
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import existing website
+        shell: python
+        run: |
+          import pathlib, urllib.request, urllib.parse, concurrent.futures, gzip, base64, json, time
+          if not pathlib.Path("index.html").exists():
+              files = json.loads(gzip.decompress(base64.b64decode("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")))
+              base = "https://seoulmemoryofevie.magneticfable512.chatgpt.site/"
+              def download(name):
+                  for attempt in range(4):
+                      try:
+                          data = urllib.request.urlopen(base + urllib.parse.quote(name), timeout=90).read()
+                          path = pathlib.Path(name)
+                          path.parent.mkdir(parents=True, exist_ok=True)
+                          path.write_bytes(data)
+                          return
+                      except Exception:
+                          if attempt == 3: raise
+                          time.sleep(2)
+              with concurrent.futures.ThreadPoolExecutor(max_workers=8) as executor:
+                  list(executor.map(download, files))
+          pathlib.Path(".nojekyll").touch()
+      - name: Save imported source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          if ! git diff --cached --quiet; then
+            git commit -m "Import complete photo bookshelf"
+            git push
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Publish website
+        id: deployment
+        uses: actions/deploy-pages@v4
