@@ -28,7 +28,7 @@ jobs:
               def download(name):
                   for attempt in range(4):
                       try:
-                          data = urllib.request.urlopen(base + urllib.parse.quote(name), timeout=90).read()
+                          data = urllib.request.urlopen(urllib.request.Request(base + urllib.parse.quote(name), headers={"User-Agent":"Mozilla/5.0"}), timeout=90).read()
                           path = pathlib.Path(name)
                           path.parent.mkdir(parents=True, exist_ok=True)
                           path.write_bytes(data)
@@ -55,3 +55,4 @@ jobs:
       - name: Publish website
         id: deployment
         uses: actions/deploy-pages@v4
+
