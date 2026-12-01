@@ -1,0 +1,7 @@
+﻿Mode: built-in image_gen.imagegen
+Reference: codex-clipboard-91430529-21eb-4d8e-93ea-7cd5c27fee1f.jpg
+Output: beer-lamp.png
+Transparent background: true
+
+Prompt:
+Create one photorealistic transparent-background product cutout asset of the exact small beer-can lamp shown in the reference photo, for placement as a miniature decoration on a dark bookshelf website. The reference is the edit/design target: isolate and reconstruct this lamp only at higher clarity. Preserve its silver pale-blue aluminum beer-can base with understated dark blue decorative lettering, black circular lid/socket, and a tall clear vintage Edison glass bulb on top containing beautiful warm amber glowing filament. Front-facing very slightly 3/4 view, vertical upright complete object. Proportions: can bottom 45% of total height, narrow tall vintage bulb top 55%, lamp bulb slightly narrower than can. Realistic metal, glass, soft warm light, refined natural material appearance. Do not include shelves, tabletop, brick/wood background, screenshot navigation, people, other objects, or any rectangular background. Keep whole lamp within frame with only a small margin; actual transparent alpha around lamp and through transparent glass where possible. Soft restrained amber glow, no enormous glow cloud. This will be a small 150px-tall website asset. Save the output image as an asset file.

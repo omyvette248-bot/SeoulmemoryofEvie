@@ -1,0 +1,20 @@
+.journal-snow { position: fixed; inset: 0; z-index: 900; overflow: hidden; pointer-events: none; }
+.journal-snow i { position: absolute; left: var(--snow-x); top: -10px; width: var(--snow-size); height: var(--snow-size); border-radius: 50%; background: #fff; opacity: var(--snow-alpha); box-shadow: 0 0 4px #fffb, 0 1px 2px #72808b55; animation: journal-snow-fall var(--snow-duration) linear var(--snow-delay) infinite; }
+@keyframes journal-snow-fall { 0% { transform: translate3d(0,-10px,0); } 50% { transform: translate3d(calc(var(--snow-drift) * -.3),50dvh,0); } 100% { transform: translate3d(var(--snow-drift),calc(100dvh + 15px),0); } }
+.journal-letter-page { background: #eeede8; }
+.journal-letter-page::before { content: ""; position: absolute; inset: 8% 6%; background: #dcdcd5; transform: rotate(-1.5deg); border: 1px solid #cecec5; }
+.journal-letter-note { position: absolute; inset: 14% 9% 12%; padding: 9% 7%; background: #fcfbf7; border: 1px solid #dbdacf; box-shadow: 2px 4px 5px #26261f1a; display: flex; flex-direction: column; justify-content: center; transform: rotate(.6deg); }
+.journal-letter-kicker { margin: 0 0 30px; font: 9px/1.4 Arial,sans-serif; letter-spacing: .15em; color: #74746b; }
+.journal-letter-body { margin: 0; color: #292923; font: 700 clamp(18px,2vw,25px)/1.85 "Source Han Sans",sans-serif; overflow-wrap: anywhere; }
+.journal-letter-page .page-number { right: 20px; bottom: 13px; font-size: 8px; }
+@media (prefers-reduced-motion: reduce) { .journal-snow { display: none; } }
+
+/* Use the user's unprinted torn-paper material at its original proportions. */
+.journal-letter-page::before { display: none; }
+.journal-letter-note {
+  inset: auto; top: 50%; left: 50%; width: 86%; height: auto; aspect-ratio: 495 / 480;
+  transform: translate(-50%,-50%) rotate(-1deg); padding: 10% 12%;
+  background: none; border: 0; box-shadow: none; isolation: isolate;
+  filter: drop-shadow(2px 4px 3px #28282025);
+}
+.journal-letter-paper { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }

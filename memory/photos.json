@@ -1,0 +1,70 @@
+[
+  {
+    "file": "assets/memory.mp4",
+    "sha256": "250d8fcfd57b44569a22fbaed247764c8546baa7dc35fc7c7ab1f5982af2ed1f"
+  },
+  {
+    "file": "assets/photos/01.jpg",
+    "sha256": "545fb0ad0b0ec26e1cb27a5eb7c017be56f9704e0a80e52b07c511b0fd539a78"
+  },
+  {
+    "file": "assets/photos/02.jpg",
+    "sha256": "86a437d02457ea8fc33893dda5f7892ebba5128ba45b928099f07fe125a0e840"
+  },
+  {
+    "file": "assets/photos/03.jpg",
+    "sha256": "377bc5bee69579f1e6e6c16fa686acfa4340cd8b7310ace2fbb589a508e32172"
+  },
+  {
+    "file": "assets/photos/04.jpg",
+    "sha256": "b287638de111168340be34dd7191e810fd5cc86dceb97594fd453cfc1caa186f"
+  },
+  {
+    "file": "assets/photos/05.jpg",
+    "sha256": "b6a05724b1c5d10feb10841cf3ac2c467776631f6a3a5fd5c88dbfad889c6ef1"
+  },
+  {
+    "file": "assets/photos/07-namsan-chat.jpg",
+    "sha256": "011e4fcfcdd4d362f5fc38bfedd14d0e8d86240a21c474e33d0fb2994daa7bec"
+  },
+  {
+    "file": "assets/photos/06.jpg",
+    "sha256": "6f1121cbb493934cf9711a043cf59d26e9c348d29175748b89584ef833a0b048"
+  },
+  {
+    "file": "assets/photos/07.jpg",
+    "sha256": "824b4f219a0468192e944697a351eef07ccd922703e4c203da25ecd1af638c88"
+  },
+  {
+    "file": "assets/memory-09.mp4",
+    "sha256": "c03187f144ed8546fc2ba149c0b8791ae203dd55c0487cfc8093570eed1b4b8a"
+  },
+  {
+    "file": "assets/photos/10-hybe.jpg",
+    "sha256": "799bf4073f429a5e051119bc7ec094cc589ba87b48c30aaeadeedae6b47fb322"
+  },
+  {
+    "file": "assets/photos/09.jpg",
+    "sha256": "f474d7a789e565b081ab1a13c80ceb221f9116802c47200112a9b8c93cef9bde"
+  },
+  {
+    "file": "assets/photos/10.jpg",
+    "sha256": "c41fa560d4e435d7ac7a9aa743c24bd756579a23c7ce8ced2d5da8719f5e1306"
+  },
+  {
+    "file": "assets/photos/11.jpg",
+    "sha256": "e3bb272ccd6abe3f60c321f414301d8b1839982f8c5e68e503ddd7de61a8a316"
+  },
+  {
+    "file": "assets/photos/12.jpg",
+    "sha256": "d761a2a27443a44c7f2d47e19664376c93978088786e95a577c3d04a4e8c5e82"
+  },
+  {
+    "file": "assets/photos/13.jpg",
+    "sha256": "5031223b12db0b0765acd16be04d0cac1e9fbb1efa558744db33293732893768"
+  },
+  {
+    "file": "assets/photos/14.jpg",
+    "sha256": "c3123e42e334cc767a7ce6772dcf953aa8df3cdadff85223747235029c7ab63a"
+  }
+]

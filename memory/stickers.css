@@ -1,0 +1,90 @@
+.memory-photo > .memory-caption { display: none; }
+.book-rig { width: min(calc(100% - 360px), 960px); }
+.margin-caption {
+  position: absolute;
+  top: 50%;
+  width: 180px;
+  margin: 0;
+  transform: translateY(-50%);
+  color: #302e28;
+  font: 700 18px/1.6 "Source Han Sans", sans-serif;
+  overflow-wrap: anywhere;
+}
+.margin-caption--left { left: 0; }
+.margin-caption--right { right: 0; }
+.margin-caption {
+  padding: 32px 25px 28px 20px;
+  background: url("assets/stickers/cream-notepaper.png") center / 100% 100% no-repeat;
+  filter: drop-shadow(1px 5px 4px #29251e25);
+  line-height: 1.65;
+}
+.margin-caption[data-paper="short"] {
+  padding: 35px 24px 30px;
+  background-image: url("assets/stickers/taped-note.png");
+}
+.margin-caption[data-paper="blue"] {
+  padding: 56px 22px 26px;
+  background-image: url("assets/stickers/blue-notepad.png");
+}
+.margin-caption::after {
+  content: ""; position: absolute; width: 32px; height: 32px;
+  bottom: -9px; right: 8px;
+  background: url("assets/stickers/blue-star.png") center / contain no-repeat;
+  transform: rotate(16deg); pointer-events: none;
+}
+.margin-caption--right::after { background-image: url("assets/stickers/crayon-heart.png"); }
+.sticker-launcher, .sticker-panel button, .sticker-panel input, .sticker-panel select { font: inherit; }
+.sticker-launcher {
+  position: fixed; right: 22px; bottom: 22px; z-index: 1000;
+  border: 1px solid #d4cdbf; padding: 12px 20px;
+  background: #fffdf6; color: #171715; box-shadow: 0 3px 12px #28241c25;
+  font: 700 17px "Source Han Sans", sans-serif; cursor: pointer;
+}
+.sticker-launcher::before { content: "★"; color: #517fbb; margin-right: 10px; }
+.sticker-panel {
+  position: fixed; right: 18px; top: 18px; bottom: 80px; width: min(360px, calc(100vw - 36px));
+  z-index: 1200; padding: 22px 18px; overflow-y: auto;
+  background: #faf9f5; color: #181815; border: 1px solid #dedbd3;
+  box-shadow: 0 8px 32px #1e1b1633; font: 14px/1.5 Arial, sans-serif;
+}
+.sticker-panel[hidden], .sticker-editor[hidden], .margin-caption[hidden] { display: none; }
+.sticker-panel__close { position: absolute; right: 10px; top: 7px; border: 0; background: none; font-size: 24px !important; cursor: pointer; }
+.sticker-heading { text-align: center; margin: 5px 0 22px; }
+.sticker-heading small { display: inline-block; padding: 3px 18px; border-radius: 30px; background: #6383a6; color: white; font-weight: 700; letter-spacing: .05em; }
+.sticker-heading h2 { margin: 8px 8px 0; padding: 8px 10px 2px; background: #fffefa; box-shadow: 1px 4px 9px #26221a1c; font: 700 34px/1.3 "Source Han Sans", sans-serif; letter-spacing: .18em; }
+.sticker-heading p { margin: 0 8px; padding: 0 0 9px; background: #fffefa; box-shadow: 1px 6px 9px #26221a10; font: 18px KaiTi, cursive; }
+.sticker-heading::before { content: "★"; float: left; color: #236bc0; font-size: 26px; transform: rotate(-12deg); }
+.sticker-panel label { display: block; margin: 10px 0; }
+.sticker-panel input[type=search], .sticker-panel select { width: 100%; padding: 8px; border: 1px solid #d6d3c9; background: #fffefa; color: #282721; }
+.sticker-filters { display: flex; gap: 6px; margin: 10px 0; }
+.sticker-filters button { flex: 1; padding: 6px; background: #fffefa; border: 1px solid #d6d3c9; cursor: pointer; }
+.sticker-filters button[aria-pressed=true] { background: #6383a6; border-color: #6383a6; color: white; }
+.sticker-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.sticker-grid button { height: 86px; border: 1px solid #e8e4db; background: #f1eee6; padding: 7px; cursor: pointer; }
+.sticker-grid img { width: 100%; height: 100%; object-fit: contain; }
+.sticker-grid button:hover { border-color: #6383a6; background: #fff; }
+.sticker-grid button:disabled { opacity: .5; cursor: default; }
+.sticker-help { color: #68665f; font-size: 12px; }
+.sticker-editor { border-top: 1px solid #d8d5cc; border-bottom: 1px solid #d8d5cc; margin: 10px 0; padding: 5px 0 12px; }
+.sticker-editor input { width: 100%; }
+.sticker-editor button { border: 1px solid #d6d3c9; background: #fffefa; padding: 6px 12px; cursor: pointer; }
+.placed-sticker {
+  position: absolute; z-index: 5; height: auto; padding: 0; border: 0;
+  background: transparent; cursor: grab; touch-action: none;
+  transform: translate(-50%, -50%) rotate(var(--sticker-rotation, 0deg));
+}
+.placed-sticker img { display: block; width: 100%; height: auto; max-height: 100%; object-fit: contain; pointer-events: none; }
+.placed-sticker.is-selected { outline: 1px dashed #6383a6; outline-offset: 5px; }
+.placed-sticker:active { cursor: grabbing; }
+@media (max-width: 760px) {
+  body { overflow-y: auto; }
+  .room { min-height: 100dvh; }
+  .stage { display: flex; flex-direction: column; justify-content: center; gap: 18px; }
+  .book-rig { width: 100%; height: min(58dvh, 580px); }
+  .margin-caption { position: relative; top: auto; left: auto; right: auto; transform: none; width: min(100%, 340px); padding: 40px 55px 36px 28px; }
+  .margin-caption[data-paper="short"] { padding: 38px 35px 32px; }
+  .margin-caption[data-paper="blue"] { padding: 48px 30px 30px; }
+  .sticker-launcher { right: 12px; bottom: 12px; padding: 10px 14px; }
+}
+.note-sticker-layer { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.note-sticker-layer .placed-sticker { pointer-events: auto; }

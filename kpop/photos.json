@@ -1,0 +1,37 @@
+[
+  {
+    "position": 1,
+    "file": "assets/photos/01.jpg",
+    "sha256": "dedcd57d47d3003f16becd386f1577da8ea1ef17d1788f7f49bffa05ef68198d"
+  },
+  {
+    "position": 2,
+    "file": "assets/photos/02.jpg",
+    "sha256": "e0956f1a27a64abccbff9ca4111298e70f46c6f840780d9a0c4034ca1d440670"
+  },
+  {
+    "position": 3,
+    "file": "assets/photos/03.jpg",
+    "sha256": "5e0044f1df37e75ee3c2c7400b6352f29dc4ae28b044406ca8210c1f3017efe3"
+  },
+  {
+    "position": 4,
+    "file": "assets/photos/04.jpg",
+    "sha256": "8b7a3dd5da224cea3977f8ad27498442c187f1984f571d5acec7ab5f96b83f01"
+  },
+  {
+    "position": 5,
+    "file": "assets/photos/05.jpg",
+    "sha256": "0ee007153932916080a55bc919d36450b66da157b83316b7a5184f0e81d73991"
+  },
+  {
+    "position": 6,
+    "file": "assets/photos/06.jpg",
+    "sha256": "b636b330e15b055e72bf7a3a8a666ea12201d832d2b290a9061c4b87706a05f0"
+  },
+  {
+    "position": 7,
+    "file": "assets/photos/07.jpg",
+    "sha256": "d88d68051889825ee46fd7dadae1bb07561effb615c98763b9a0872a483a6e42"
+  }
+]

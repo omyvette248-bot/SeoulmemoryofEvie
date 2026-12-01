@@ -1,0 +1,5 @@
+.cover, .back-cover { background: #183f35; }
+.book-header a { color: inherit; text-decoration: none; }
+.book-header a:hover { text-decoration: underline; }
+.food-photo { padding: 28px 24px 42px; }
+.food-photo img { object-fit: contain; }

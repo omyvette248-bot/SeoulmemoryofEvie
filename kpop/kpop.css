@@ -1,0 +1,5 @@
+.cover, .back-cover { background: #722f43; }
+.book-header a { color: inherit; text-decoration: none; }
+.book-header a:hover { text-decoration: underline; }
+.kpop-photo { padding: 28px 24px 42px; }
+.kpop-photo img { object-fit: contain; }
